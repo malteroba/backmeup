@@ -14,8 +14,6 @@ Config-driven backups for the services running in your Docker setup: PostgreSQL 
 
 ## Quick start
 
-The examples assume that the image's entrypoint runs `backup.py`. Replace `<owner>/<repo>` with your repository in lowercase.
-
 1. Create `config/backup.yml`:
 
    ```yaml
@@ -52,7 +50,7 @@ The examples assume that the image's entrypoint runs `backup.py`. Replace `<owne
    ```yaml
    services:
      backup:
-       image: ghcr.io/<owner>/<repo>:latest
+       image: ghcr.io/malteroba/backmeup:latest
        restart: unless-stopped
        environment:
          TZ: Europe/Berlin
