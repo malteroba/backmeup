@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # the postgres client must be at least as new as the backed up postgres servers
 RUN apk add --no-cache \
